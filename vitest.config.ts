@@ -8,6 +8,7 @@ export default defineConfig({
     coverage: {
       reporter: ['text', 'json', 'html'],
     },
+    pool: 'forks'
   },
   resolve: {
     alias: {
